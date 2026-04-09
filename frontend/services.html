@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Services | Varkhad Technologies & Pvt. Ltd.</title>
+  <meta name="description" content="Explore Varkhad Technologies' full range of IT services including web development, mobile apps, AI, cloud solutions, cybersecurity, and data analytics."/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+<div id="loading-screen"><div class="loader-logo">Varkhad <span>Tech</span></div><div class="loader-bar"><div class="loader-progress"></div></div></div>
+<div class="toast-container" id="toastContainer"></div>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo"><div class="logo-icon">VT</div><div class="logo-text">Varkhad Technologies <span>Private Limited</span></div></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html" class="active">Services</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li><li><a href="admin.html" class="nav-cta">Admin</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleNav()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="breadcrumb"><a href="index.html">Home</a> › <span>Services</span></div>
+  <h1>Our <span style="background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Services</span></h1>
+  <p>Comprehensive technology solutions designed to accelerate your business growth and digital transformation.</p>
+</div>
+
+<!-- All Services -->
+<section class="section">
+  <div class="container">
+    <div class="services-grid">
+
+      <div class="service-card animate" style="grid-column:span 1;">
+        <div class="service-icon">🌐</div>
+        <h3>Web Development</h3>
+        <p>Custom websites and web applications built with the latest frameworks — React, Next.js, Node.js, and more. Fully responsive, SEO-optimized, and blazing fast.</p>
+        <ul style="margin-top:1rem;list-style:none;">
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ Custom Web Applications</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ E-Commerce Platforms</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ CMS & Blog Platforms</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;">✅ API Development & Integration</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline" style="margin-top:1.5rem;width:100%;justify-content:center;border-radius:8px;">Get Quote</a>
+      </div>
+
+      <div class="service-card animate">
+        <div class="service-icon">📱</div>
+        <h3>Mobile App Development</h3>
+        <p>Native and cross-platform mobile applications for iOS and Android using React Native and Flutter. Performance-first, beautiful UI.</p>
+        <ul style="margin-top:1rem;list-style:none;">
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ iOS & Android Apps</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ Cross-Platform with React Native</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ App Store / Play Store Publishing</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;">✅ Push Notifications & Offline Support</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline" style="margin-top:1.5rem;width:100%;justify-content:center;border-radius:8px;">Get Quote</a>
+      </div>
+
+      <div class="service-card animate">
+        <div class="service-icon">🤖</div>
+        <h3>Artificial Intelligence & ML</h3>
+        <p>Implement intelligent automation, predictive analytics, NLP, and computer vision solutions using TensorFlow, PyTorch, and OpenAI APIs.</p>
+        <ul style="margin-top:1rem;list-style:none;">
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ Chatbots & Virtual Assistants</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ Predictive Analytics</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ Image & Speech Recognition</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;">✅ Recommendation Systems</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline" style="margin-top:1.5rem;width:100%;justify-content:center;border-radius:8px;">Get Quote</a>
+      </div>
+
+      <div class="service-card animate">
+        <div class="service-icon">☁️</div>
+        <h3>Cloud Solutions & DevOps</h3>
+        <p>Migrate and modernize your infrastructure with AWS, Azure, and GCP. CI/CD pipelines, containerization, and managed Kubernetes clusters.</p>
+        <ul style="margin-top:1rem;list-style:none;">
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ Cloud Migration & Architecture</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ Docker & Kubernetes</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ CI/CD Pipeline Setup</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;">✅ 24/7 Monitoring & Auto-Scaling</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline" style="margin-top:1.5rem;width:100%;justify-content:center;border-radius:8px;">Get Quote</a>
+      </div>
+
+      <div class="service-card animate">
+        <div class="service-icon">🔒</div>
+        <h3>Cybersecurity</h3>
+        <p>Protect your business with comprehensive security audits, penetration testing, VAPT, and enterprise security solutions.</p>
+        <ul style="margin-top:1rem;list-style:none;">
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ Penetration Testing (VAPT)</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ Security Code Reviews</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ SSL/TLS & Data Encryption</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;">✅ Compliance (GDPR, ISO 27001)</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline" style="margin-top:1.5rem;width:100%;justify-content:center;border-radius:8px;">Get Quote</a>
+      </div>
+
+      <div class="service-card animate">
+        <div class="service-icon">📊</div>
+        <h3>Data Analytics & BI</h3>
+        <p>Transform raw data into powerful insights with custom dashboards, ETL pipelines, and business intelligence tools.</p>
+        <ul style="margin-top:1rem;list-style:none;">
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ Real-Time Dashboards</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ ETL & Data Pipelines</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ Power BI / Tableau Integration</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;">✅ Custom Reporting Systems</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline" style="margin-top:1.5rem;width:100%;justify-content:center;border-radius:8px;">Get Quote</a>
+      </div>
+
+      <div class="service-card animate">
+        <div class="service-icon">🎨</div>
+        <h3>UI/UX Design</h3>
+        <p>Award-winning design that converts. From wireframes to pixel-perfect prototypes and design systems built in Figma.</p>
+        <ul style="margin-top:1rem;list-style:none;">
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ User Research & Personas</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ Wireframes & Prototypes</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ Design System Creation</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;">✅ Usability Testing</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline" style="margin-top:1.5rem;width:100%;justify-content:center;border-radius:8px;">Get Quote</a>
+      </div>
+
+      <div class="service-card animate">
+        <div class="service-icon">🛒</div>
+        <h3>E-Commerce Solutions</h3>
+        <p>Complete e-commerce ecosystems — from product catalog to payment gateway integration, inventory, and order management.</p>
+        <ul style="margin-top:1rem;list-style:none;">
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ Custom E-Commerce Stores</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ Payment Gateway Integration</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ Inventory & Order Management</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;">✅ Multi-Vendor Marketplaces</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline" style="margin-top:1.5rem;width:100%;justify-content:center;border-radius:8px;">Get Quote</a>
+      </div>
+
+      <div class="service-card animate">
+        <div class="service-icon">🔧</div>
+        <h3>IT Consulting & Support</h3>
+        <p>Strategic technology consulting and 24/7 managed IT support to keep your business running at peak performance.</p>
+        <ul style="margin-top:1rem;list-style:none;">
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ Technology Roadmap Planning</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ Digital Transformation Strategy</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;border-bottom:1px solid var(--border);">✅ 24/7 Managed IT Support</li>
+          <li style="color:var(--text-muted);font-size:0.85rem;padding:0.3rem 0;">✅ Staff Augmentation</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline" style="margin-top:1.5rem;width:100%;justify-content:center;border-radius:8px;">Get Quote</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Process Section -->
+<section class="section" style="background:var(--dark-2);">
+  <div class="container">
+    <div class="section-header animate">
+      <span class="section-badge">Our Process</span>
+      <h2 class="section-title">How We Work</h2>
+      <p class="section-subtitle">A streamlined process that ensures top quality delivery every single time.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem;">
+      <div style="text-align:center;padding:2rem;" class="animate">
+        <div style="width:60px;height:60px;background:var(--gradient);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.3rem;font-weight:800;color:white;margin:0 auto 1rem;">1</div>
+        <h3 style="color:var(--white);margin-bottom:0.5rem;">Discovery</h3>
+        <p style="color:var(--text-muted);font-size:0.9rem;">Understanding your needs, goals, and technical requirements in depth.</p>
+      </div>
+      <div style="text-align:center;padding:2rem;" class="animate">
+        <div style="width:60px;height:60px;background:var(--gradient);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.3rem;font-weight:800;color:white;margin:0 auto 1rem;">2</div>
+        <h3 style="color:var(--white);margin-bottom:0.5rem;">Planning</h3>
+        <p style="color:var(--text-muted);font-size:0.9rem;">Architecture design, sprint planning, and detailed project roadmap.</p>
+      </div>
+      <div style="text-align:center;padding:2rem;" class="animate">
+        <div style="width:60px;height:60px;background:var(--gradient);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.3rem;font-weight:800;color:white;margin:0 auto 1rem;">3</div>
+        <h3 style="color:var(--white);margin-bottom:0.5rem;">Development</h3>
+        <p style="color:var(--text-muted);font-size:0.9rem;">Agile development with weekly demos and continuous client feedback.</p>
+      </div>
+      <div style="text-align:center;padding:2rem;" class="animate">
+        <div style="width:60px;height:60px;background:var(--gradient);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.3rem;font-weight:800;color:white;margin:0 auto 1rem;">4</div>
+        <h3 style="color:var(--white);margin-bottom:0.5rem;">Testing</h3>
+        <p style="color:var(--text-muted);font-size:0.9rem;">Rigorous QA testing, performance optimization, and security checks.</p>
+      </div>
+      <div style="text-align:center;padding:2rem;" class="animate">
+        <div style="width:60px;height:60px;background:var(--gradient);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.3rem;font-weight:800;color:white;margin:0 auto 1rem;">5</div>
+        <h3 style="color:var(--white);margin-bottom:0.5rem;">Launch & Support</h3>
+        <p style="color:var(--text-muted);font-size:0.9rem;">Smooth deployment with ongoing monitoring and maintenance support.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section" style="text-align:center;">
+  <div class="container animate">
+    <h2 class="section-title">Have a Project in Mind?</h2>
+    <p class="section-subtitle" style="margin-bottom:2rem;">Let's turn your idea into a powerful digital product.</p>
+    <a href="contact.html" class="btn btn-primary" style="font-size:1rem;padding:1rem 2.5rem;">🚀 Start Your Project →</a>
+  </div>
+</section>
+
+<footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><a href="index.html" class="nav-logo" style="margin-bottom:1rem;display:inline-flex;"><div class="logo-icon">VT</div><div class="logo-text">Varkhad Technologies <span>Private Limited</span></div></a><p>Building digital solutions that power businesses forward.</p></div><div><h4 class="footer-heading">Quick Links</h4><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li></ul></div><div><h4 class="footer-heading">Services</h4><ul class="footer-links"><li><a href="services.html">Web Development</a></li><li><a href="services.html">Mobile Apps</a></li><li><a href="services.html">AI & ML</a></li><li><a href="services.html">Cloud Solutions</a></li></ul></div><div><h4 class="footer-heading">Contact</h4><ul class="footer-links"><li><a href="tel:9935600481">📞 +91 9935600481</a></li><li><a href="mailto:mv4708466@gmail.com">✉️ mv4708466@gmail.com</a></li><li><a href="https://wa.me/919935600481">💬 WhatsApp</a></li><li><a href="#">📍 Prayagraj - 212301</a></li></ul></div></div><div class="footer-bottom"><p>© 2024 Varkhad Technologies Private Limited. All rights reserved.</p><p>Made with ❤️ in Prayagraj, India</p></div></div></footer>
+
+<a href="https://wa.me/919935600481" class="whatsapp-btn" target="_blank">💬<span class="whatsapp-tooltip">Chat on WhatsApp</span></a>
+<button class="chatbot-toggle" onclick="toggleChatbot()">🤖</button>
+<div class="chatbot-box" id="chatbotBox"><div class="chatbot-header"><div style="font-size:1.5rem;">🤖</div><div><h4>VarkhAI Assistant</h4><p>🟢 Online</p></div><button onclick="toggleChatbot()" style="margin-left:auto;background:none;border:none;color:white;cursor:pointer;font-size:1.2rem;">✕</button></div><div class="chatbot-messages" id="chatMessages"><div class="chat-msg bot">👋 Hi! I can help you choose the right service. What are you looking for?</div></div><div class="chat-quick-btns" id="quickBtns"><button class="quick-btn" onclick="quickChat('Web Development')">🌐 Web Dev</button><button class="quick-btn" onclick="quickChat('Mobile App')">📱 Mobile</button><button class="quick-btn" onclick="quickChat('AI solutions')">🤖 AI</button></div><div class="chatbot-input"><input type="text" id="chatInput" placeholder="Ask about services..." onkeypress="if(event.key==='Enter')sendChat()"/><button onclick="sendChat()">➤</button></div></div>
+
+<script src="js/main.js"></script>
+<script src="js/chatbot.js"></script>
+</body>
+</html>

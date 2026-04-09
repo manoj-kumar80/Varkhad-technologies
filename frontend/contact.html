@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us | Varkhad Technologies & Pvt. Ltd.</title>
+  <meta name="description" content="Get in touch with Varkhad Technologies. Call, WhatsApp, email, or visit us in Prayagraj."/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+<div id="loading-screen"><div class="loader-logo">Varkhad <span>Tech</span></div><div class="loader-bar"><div class="loader-progress"></div></div></div>
+<div class="toast-container" id="toastContainer"></div>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo"><div class="logo-icon">VT</div><div class="logo-text">Varkhad Technologies <span>Private Limited</span></div></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html" class="active">Contact</a></li><li><a href="admin.html" class="nav-cta">Admin</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleNav()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="breadcrumb"><a href="index.html">Home</a> › <span>Contact</span></div>
+  <h1>Get In <span style="background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Touch</span></h1>
+  <p>We're here to help. Reach out through any channel — we typically respond within 24 hours.</p>
+</div>
+
+<!-- Contact Section -->
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+      <!-- Contact Info -->
+      <div class="animate">
+        <h3 style="color:var(--white);font-size:1.3rem;font-weight:700;margin-bottom:1.5rem;">Contact Information</h3>
+
+        <a href="tel:+919935600481" class="contact-info-card">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h4>Phone Number</h4>
+            <p>+91 9935600481</p>
+            <span style="font-size:0.75rem;color:var(--success);">Click to call</span>
+          </div>
+        </a>
+
+        <a href="mailto:mv4708466@gmail.com" class="contact-info-card">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <h4>Email Address</h4>
+            <p>mv4708466@gmail.com</p>
+            <span style="font-size:0.75rem;color:var(--success);">24hr response time</span>
+          </div>
+        </a>
+
+        <a href="https://wa.me/919935600481?text=Hello!%20I%20want%20to%20know%20more%20about%20your%20services." target="_blank" class="contact-info-card" style="border-color:rgba(37,211,102,0.2);">
+          <div class="contact-icon" style="background:rgba(37,211,102,0.1);">💬</div>
+          <div>
+            <h4>WhatsApp</h4>
+            <p>+91 9935600481</p>
+            <span style="font-size:0.75rem;color:#25d366;">Open WhatsApp Chat →</span>
+          </div>
+        </a>
+
+        <a href="#" class="contact-info-card">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h4>Office Address</h4>
+            <p>Banpurva Semari Akodha,</p>
+            <p>Karchhana, Prayagraj - 212301</p>
+            <p>Uttar Pradesh, India</p>
+          </div>
+        </a>
+
+        <a href="#" class="contact-info-card">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <h4>Business Hours</h4>
+            <p>Mon–Sat: 9:00 AM – 7:00 PM</p>
+            <p>Sunday: By Appointment</p>
+          </div>
+        </a>
+
+        <!-- Google Maps -->
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3602.01!2d81.69!3d25.45!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDI3JzAwLjAiTiA4McKwNDEnMjQuMCJF!5e0!3m2!1sen!2sin!4v1617000000000!5m2!1sen!2sin"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Varkhad Technologies Location">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="animate">
+        <h3 style="color:var(--white);font-size:1.3rem;font-weight:700;margin-bottom:1.5rem;">Send Us a Message</h3>
+        <form class="form-container" id="contactForm" onsubmit="submitContact(event)" novalidate style="padding:2rem;">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cName">Full Name *</label>
+              <input type="text" id="cName" placeholder="Your full name" required/>
+              <div class="form-error" id="cNameErr">Name is required</div>
+            </div>
+            <div class="form-group">
+              <label for="cEmail">Email Address *</label>
+              <input type="email" id="cEmail" placeholder="your@email.com" required/>
+              <div class="form-error" id="cEmailErr">Valid email required</div>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cPhone">Phone Number</label>
+              <input type="tel" id="cPhone" placeholder="+91 9XXXXXXXXX"/>
+            </div>
+            <div class="form-group">
+              <label for="cSubject">Subject *</label>
+              <select id="cSubject" required>
+                <option value="">-- Select Subject --</option>
+                <option value="General Inquiry">General Inquiry</option>
+                <option value="Service Request">Service Request</option>
+                <option value="Project Discussion">Project Discussion</option>
+                <option value="Partnership">Partnership</option>
+                <option value="Support">Technical Support</option>
+                <option value="Career">Career Inquiry</option>
+              </select>
+              <div class="form-error" id="cSubjectErr">Please select a subject</div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="cMessage">Message *</label>
+            <textarea id="cMessage" rows="5" placeholder="Tell us about your project or what you need help with..." required></textarea>
+            <div class="form-error" id="cMessageErr">Message is required</div>
+          </div>
+          <button type="submit" class="btn btn-primary" id="contactSubmitBtn" style="width:100%;justify-content:center;font-size:1rem;padding:1rem;">
+            📩 Send Message
+          </button>
+          <div id="contactSuccess" style="display:none;background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.3);border-radius:12px;padding:1.5rem;text-align:center;margin-top:1rem;">
+            <div style="font-size:2.5rem;margin-bottom:0.5rem;">✅</div>
+            <h3 style="color:var(--success);margin-bottom:0.5rem;">Message Sent!</h3>
+            <p style="color:var(--text-muted);font-size:0.9rem;">We'll get back to you within 24 hours.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Quick Contact Buttons -->
+<section class="section" style="background:var(--dark-2);text-align:center;">
+  <div class="container animate">
+    <h2 class="section-title">Prefer a Quick Chat?</h2>
+    <p class="section-subtitle" style="margin-bottom:2rem;">Reach us instantly via your preferred channel.</p>
+    <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+      <a href="tel:+919935600481" class="btn btn-primary">📞 Call Now</a>
+      <a href="https://wa.me/919935600481" target="_blank" class="btn" style="background:#25d366;color:white;">💬 WhatsApp Now</a>
+      <a href="mailto:mv4708466@gmail.com" class="btn btn-outline">✉️ Send Email</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><a href="index.html" class="nav-logo" style="margin-bottom:1rem;display:inline-flex;"><div class="logo-icon">VT</div><div class="logo-text">Varkhad Technologies <span>Private Limited</span></div></a><p>Building digital solutions that power businesses forward.</p></div><div><h4 class="footer-heading">Quick Links</h4><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li></ul></div><div><h4 class="footer-heading">Services</h4><ul class="footer-links"><li><a href="services.html">Web Development</a></li><li><a href="services.html">Mobile Apps</a></li><li><a href="services.html">AI & ML</a></li><li><a href="services.html">Cloud Solutions</a></li></ul></div><div><h4 class="footer-heading">Contact</h4><ul class="footer-links"><li><a href="tel:9935600481">📞 +91 9935600481</a></li><li><a href="mailto:mv4708466@gmail.com">✉️ mv4708466@gmail.com</a></li><li><a href="https://wa.me/919935600481">💬 WhatsApp</a></li><li><a href="#">📍 Prayagraj - 212301</a></li></ul></div></div><div class="footer-bottom"><p>© 2024 Varkhad Technologies Private Limited. All rights reserved.</p><p>Made with ❤️ in Prayagraj, India</p></div></div></footer>
+
+<a href="https://wa.me/919935600481" class="whatsapp-btn" target="_blank">💬<span class="whatsapp-tooltip">Chat on WhatsApp</span></a>
+<button class="chatbot-toggle" onclick="toggleChatbot()">🤖</button>
+<div class="chatbot-box" id="chatbotBox"><div class="chatbot-header"><div style="font-size:1.5rem;">🤖</div><div><h4>VarkhAI Assistant</h4><p>🟢 Online</p></div><button onclick="toggleChatbot()" style="margin-left:auto;background:none;border:none;color:white;cursor:pointer;font-size:1.2rem;">✕</button></div><div class="chatbot-messages" id="chatMessages"><div class="chat-msg bot">👋 Need to reach us? I can help direct you to the right contact channel!</div></div><div class="chat-quick-btns" id="quickBtns"><button class="quick-btn" onclick="quickChat('Phone')">📞 Phone</button><button class="quick-btn" onclick="quickChat('WhatsApp')">💬 WhatsApp</button><button class="quick-btn" onclick="quickChat('Address')">📍 Address</button></div><div class="chatbot-input"><input type="text" id="chatInput" placeholder="Ask anything..." onkeypress="if(event.key==='Enter')sendChat()"/><button onclick="sendChat()">➤</button></div></div>
+
+<script src="js/main.js"></script>
+<script src="js/chatbot.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

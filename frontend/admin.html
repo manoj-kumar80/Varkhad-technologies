@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Dashboard | Varkhad Technologies</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <style>
+    body { background:var(--dark); }
+    .admin-stat-icon { font-size:2rem;margin-bottom:0.5rem; }
+    .btn-sm { padding:0.35rem 0.85rem;font-size:0.8rem;border-radius:6px; }
+    .search-bar { display:flex;gap:0.75rem;margin-bottom:1.5rem;flex-wrap:wrap; }
+    .search-bar input, .search-bar select {
+      background:var(--glass);border:1px solid var(--border);
+      border-radius:8px;padding:0.6rem 1rem;color:var(--text);
+      font-family:inherit;font-size:0.9rem;outline:none;
+    }
+    .search-bar input:focus, .search-bar select:focus { border-color:var(--primary); }
+    .tab-buttons { display:flex;gap:0.5rem;margin-bottom:1.5rem;flex-wrap:wrap; }
+    .tab-btn {
+      padding:0.5rem 1.25rem;border-radius:50px;font-size:0.85rem;font-weight:600;
+      border:1px solid var(--border);background:var(--glass);color:var(--text-muted);
+      cursor:pointer;transition:var(--transition);font-family:inherit;
+    }
+    .tab-btn.active { background:var(--gradient);color:white;border-color:transparent; }
+    .pagination { display:flex;gap:0.5rem;align-items:center;justify-content:center;margin-top:1.5rem; }
+    .page-btn {
+      width:36px;height:36px;border-radius:8px;border:1px solid var(--border);
+      background:var(--glass);color:var(--text);cursor:pointer;font-family:inherit;
+      display:flex;align-items:center;justify-content:center;transition:var(--transition);
+    }
+    .page-btn.active, .page-btn:hover { background:var(--primary);color:white;border-color:transparent; }
+    .modal-overlay {
+      position:fixed;inset:0;background:rgba(0,0,0,0.7);backdrop-filter:blur(10px);
+      z-index:9000;display:flex;align-items:center;justify-content:center;padding:1rem;
+      display:none;
+    }
+    .modal-overlay.show { display:flex; }
+    .modal {
+      background:var(--dark-2);border:1px solid var(--border);border-radius:24px;
+      padding:2rem;max-width:600px;width:100%;max-height:80vh;overflow-y:auto;
+      animation:chatOpen 0.3s ease;
+    }
+    .modal-header { display:flex;justify-content:space-between;align-items:center;margin-bottom:1.5rem; }
+    .modal-close { background:none;border:none;color:var(--text-muted);cursor:pointer;font-size:1.3rem; }
+    .detail-row { display:flex;gap:1rem;margin-bottom:1rem;padding-bottom:1rem;border-bottom:1px solid var(--border); }
+    .detail-label { font-size:0.8rem;color:var(--text-muted);min-width:120px;font-weight:600; }
+    .detail-value { color:var(--white);font-size:0.9rem; }
+    .login-overlay {
+      position:fixed;inset:0;background:var(--dark);z-index:9999;
+      display:flex;align-items:center;justify-content:center;
+    }
+    .login-box { background:var(--dark-2);border:1px solid var(--border);border-radius:24px;padding:2.5rem;width:100%;max-width:400px;text-align:center; }
+    .login-box h2 { color:var(--white);margin-bottom:0.5rem; }
+    .login-box p { color:var(--text-muted);margin-bottom:2rem;font-size:0.9rem; }
+    .sidebar-menu li { margin-bottom:0.25rem; }
+  </style>
+</head>
+<body>
+
+<!-- Login Overlay -->
+<div class="login-overlay" id="loginOverlay">
+  <div class="login-box">
+    <div style="font-size:3rem;margin-bottom:1rem;">🔐</div>
+    <h2>Admin Access</h2>
+    <p>Enter credentials to access the Varkhad Admin Dashboard</p>
+    <div class="form-group" style="text-align:left;">
+      <label>Username</label>
+      <input type="text" id="adminUser" placeholder="admin" style="width:100%;background:var(--glass);border:1px solid var(--border);border-radius:8px;padding:0.75rem 1rem;color:var(--text);font-family:inherit;outline:none;"/>
+    </div>
+    <div class="form-group" style="text-align:left;margin-top:1rem;">
+      <label>Password</label>
+      <input type="password" id="adminPass" placeholder="••••••••" style="width:100%;background:var(--glass);border:1px solid var(--border);border-radius:8px;padding:0.75rem 1rem;color:var(--text);font-family:inherit;outline:none;" onkeypress="if(event.key==='Enter')adminLogin()"/>
+    </div>
+    <div id="loginError" style="color:var(--error);font-size:0.85rem;margin-top:0.75rem;display:none;">❌ Invalid credentials</div>
+    <button onclick="adminLogin()" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:1.5rem;">🚀 Login to Dashboard</button>
+    <p style="font-size:0.78rem;color:var(--text-muted);margin-top:1rem;">Default: admin / varkhad2024</p>
+  </div>
+</div>
+
+<div id="adminContent" style="display:none;">
+<div class="admin-layout">
+  <!-- Sidebar -->
+  <aside class="admin-sidebar">
+    <div class="sidebar-logo">
+      <span style="background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">⚡ Varkhad</span> Admin
+    </div>
+    <ul class="sidebar-menu">
+      <li><a href="#" class="active" onclick="showTab('dashboard')"><span class="icon">📊</span> Dashboard</a></li>
+      <li><a href="#" onclick="showTab('candidates')"><span class="icon">👥</span> Candidates</a></li>
+      <li><a href="#" onclick="showTab('contacts')"><span class="icon">📩</span> Messages</a></li>
+      <li><a href="#" onclick="showTab('reviews')"><span class="icon">⭐</span> Reviews</a></li>
+      <li><a href="index.html" style="margin-top:2rem;"><span class="icon">🌐</span> View Website</a></li>
+    </ul>
+    <div style="position:absolute;bottom:1.5rem;left:1.5rem;right:1.5rem;">
+      <button onclick="adminLogout()" class="btn btn-outline" style="width:100%;justify-content:center;border-radius:8px;font-size:0.85rem;">🔓 Logout</button>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="admin-main">
+
+    <!-- Dashboard Tab -->
+    <div id="tab-dashboard">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2rem;">
+        <div>
+          <h1 style="color:var(--white);font-size:1.5rem;font-weight:700;">Dashboard Overview</h1>
+          <p style="color:var(--text-muted);font-size:0.9rem;">Welcome back, Admin 👋</p>
+        </div>
+        <div style="font-size:0.85rem;color:var(--text-muted);" id="currentTime"></div>
+      </div>
+      <div class="stats-grid" id="statsGrid">
+        <div class="stat-card"><div class="admin-stat-icon">👥</div><div class="number" id="totalCandidates">–</div><div class="label">Total Candidates</div></div>
+        <div class="stat-card"><div class="admin-stat-icon">⏳</div><div class="number" id="pendingCount">–</div><div class="label">Pending Review</div></div>
+        <div class="stat-card"><div class="admin-stat-icon">📩</div><div class="number" id="messagesCount">–</div><div class="label">Messages</div></div>
+        <div class="stat-card"><div class="admin-stat-icon">⭐</div><div class="number" id="avgRatingAdmin">–</div><div class="label">Avg Rating</div></div>
+      </div>
+
+      <div class="admin-card">
+        <h3 style="color:var(--white);margin-bottom:1.5rem;font-size:1.05rem;">📋 Recent Applications</h3>
+        <div class="table-container">
+          <table id="recentTable">
+            <thead><tr><th>Name</th><th>Email</th><th>Qualification</th><th>Experience</th><th>Status</th><th>Date</th><th>Actions</th></tr></thead>
+            <tbody id="recentTbody"><tr><td colspan="7" style="text-align:center;color:var(--text-muted);padding:2rem;">Loading...</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Candidates Tab -->
+    <div id="tab-candidates" style="display:none;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2rem;flex-wrap:wrap;gap:1rem;">
+        <h1 style="color:var(--white);font-size:1.5rem;font-weight:700;">📋 All Candidates</h1>
+        <button onclick="exportCSV()" class="btn btn-outline btn-sm">⬇️ Export CSV</button>
+      </div>
+      <div class="search-bar">
+        <input type="text" id="candidateSearch" placeholder="🔍 Search by name or email..." style="flex:1;min-width:200px;" oninput="filterCandidates()"/>
+        <select id="statusFilter" onchange="filterCandidates()">
+          <option value="">All Status</option>
+          <option value="Pending">Pending</option>
+          <option value="Reviewed">Reviewed</option>
+          <option value="Shortlisted">Shortlisted</option>
+          <option value="Rejected">Rejected</option>
+        </select>
+      </div>
+      <div class="admin-card">
+        <div class="table-container">
+          <table>
+            <thead><tr><th>#</th><th>Name</th><th>Email</th><th>Phone</th><th>Qual.</th><th>Exp.</th><th>CV</th><th>Status</th><th>Date</th><th>Actions</th></tr></thead>
+            <tbody id="candidateTbody"><tr><td colspan="10" style="text-align:center;color:var(--text-muted);padding:2rem;">Loading candidates...</td></tr></tbody>
+          </table>
+        </div>
+        <div class="pagination" id="candidatePagination"></div>
+      </div>
+    </div>
+
+    <!-- Contacts Tab -->
+    <div id="tab-contacts" style="display:none;">
+      <h1 style="color:var(--white);font-size:1.5rem;font-weight:700;margin-bottom:2rem;">📩 Contact Messages</h1>
+      <div class="admin-card">
+        <div class="table-container">
+          <table>
+            <thead><tr><th>Name</th><th>Email</th><th>Subject</th><th>Message</th><th>Date</th><th>Status</th><th>Actions</th></tr></thead>
+            <tbody id="contactTbody"><tr><td colspan="7" style="text-align:center;color:var(--text-muted);padding:2rem;">Loading messages...</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Reviews Tab -->
+    <div id="tab-reviews" style="display:none;">
+      <h1 style="color:var(--white);font-size:1.5rem;font-weight:700;margin-bottom:2rem;">⭐ Reviews Management</h1>
+      <div class="admin-card">
+        <div class="tab-buttons">
+          <button class="tab-btn active" onclick="loadReviewsAdmin('all',this)">All</button>
+          <button class="tab-btn" onclick="loadReviewsAdmin('pending',this)">Pending Approval</button>
+          <button class="tab-btn" onclick="loadReviewsAdmin('approved',this)">Approved</button>
+        </div>
+        <div class="table-container">
+          <table>
+            <thead><tr><th>Name</th><th>Email</th><th>Rating</th><th>Comment</th><th>Date</th><th>Status</th><th>Actions</th></tr></thead>
+            <tbody id="reviewTbody"><tr><td colspan="7" style="text-align:center;color:var(--text-muted);padding:2rem;">Loading reviews...</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+</div>
+
+<!-- Candidate Detail Modal -->
+<div class="modal-overlay" id="candidateModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3 style="color:var(--white);">Candidate Details</h3>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <div id="modalContent"></div>
+    <div style="margin-top:1.5rem;display:flex;gap:0.75rem;flex-wrap:wrap;">
+      <button onclick="updateStatusFromModal('Shortlisted')" class="btn" style="background:rgba(16,185,129,0.1);color:var(--success);border:1px solid rgba(16,185,129,0.3);border-radius:8px;font-size:0.85rem;padding:0.5rem 1rem;">✅ Shortlist</button>
+      <button onclick="updateStatusFromModal('Reviewed')" class="btn" style="background:rgba(0,97,242,0.1);color:var(--primary-light);border:1px solid rgba(0,97,242,0.3);border-radius:8px;font-size:0.85rem;padding:0.5rem 1rem;">👁️ Mark Reviewed</button>
+      <button onclick="updateStatusFromModal('Rejected')" class="btn" style="background:rgba(239,68,68,0.1);color:var(--error);border:1px solid rgba(239,68,68,0.3);border-radius:8px;font-size:0.85rem;padding:0.5rem 1rem;">❌ Reject</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast-container" id="toastContainer"></div>
+<script src="js/main.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

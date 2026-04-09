@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Careers & Apply | Varkhad Technologies & Pvt. Ltd.</title>
+  <meta name="description" content="Join Varkhad Technologies — submit your job application, upload your CV, and start your career in tech."/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+<div id="loading-screen"><div class="loader-logo">Varkhad <span>Tech</span></div><div class="loader-bar"><div class="loader-progress"></div></div></div>
+<div class="toast-container" id="toastContainer"></div>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo"><div class="logo-icon">VT</div><div class="logo-text">Varkhad Technologies <span>Private Limited</span></div></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="careers.html" class="active">Careers</a></li><li><a href="contact.html">Contact</a></li><li><a href="admin.html" class="nav-cta">Admin</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleNav()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="breadcrumb"><a href="index.html">Home</a> › <span>Careers</span></div>
+  <h1>Join <span style="background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Our Team</span></h1>
+  <p>We're looking for passionate people to help us build the future of technology. Apply today!</p>
+</div>
+
+<!-- Why Work With Us -->
+<section class="section" style="background:var(--dark-2);">
+  <div class="container">
+    <div class="section-header animate">
+      <span class="section-badge">Work Culture</span>
+      <h2 class="section-title">Why Work at Varkhad?</h2>
+    </div>
+    <div class="values-grid">
+      <div class="value-card animate"><div class="value-icon">💰</div><h3>Competitive Pay</h3><p>Industry-leading salaries with performance bonuses and equity options.</p></div>
+      <div class="value-card animate"><div class="value-icon">🏠</div><h3>Remote Friendly</h3><p>Flexible work-from-home options with a collaborative remote culture.</p></div>
+      <div class="value-card animate"><div class="value-icon">📚</div><h3>Learning & Growth</h3><p>Continuous learning budget, certifications, and conference sponsorships.</p></div>
+      <div class="value-card animate"><div class="value-icon">🏥</div><h3>Health Benefits</h3><p>Comprehensive health insurance for you and your family.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Open Positions -->
+<section class="section">
+  <div class="container">
+    <div class="section-header animate">
+      <span class="section-badge">Open Positions</span>
+      <h2 class="section-title">Current Job Openings</h2>
+    </div>
+    <div class="jobs-grid animate">
+      <div class="job-card">
+        <div>
+          <div class="job-title">Full Stack Developer (React + Node.js)</div>
+          <div class="job-meta">
+            <span class="job-tag">📍 Prayagraj / Remote</span>
+            <span class="job-tag">⏰ Full Time</span>
+            <span class="job-tag">💰 ₹4L–₹8L/year</span>
+            <span class="job-tag">🎓 B.Tech/BCA</span>
+          </div>
+        </div>
+        <a href="#applyForm" class="btn btn-primary">Apply Now</a>
+      </div>
+      <div class="job-card">
+        <div>
+          <div class="job-title">AI/ML Engineer</div>
+          <div class="job-meta">
+            <span class="job-tag">📍 Remote</span>
+            <span class="job-tag">⏰ Full Time</span>
+            <span class="job-tag">💰 ₹6L–₹12L/year</span>
+            <span class="job-tag">🎓 M.Tech/MCA</span>
+          </div>
+        </div>
+        <a href="#applyForm" class="btn btn-primary">Apply Now</a>
+      </div>
+      <div class="job-card">
+        <div>
+          <div class="job-title">UI/UX Designer</div>
+          <div class="job-meta">
+            <span class="job-tag">📍 Prayagraj</span>
+            <span class="job-tag">⏰ Full Time</span>
+            <span class="job-tag">💰 ₹3L–₹6L/year</span>
+            <span class="job-tag">🎓 Any Design Degree</span>
+          </div>
+        </div>
+        <a href="#applyForm" class="btn btn-primary">Apply Now</a>
+      </div>
+      <div class="job-card">
+        <div>
+          <div class="job-title">DevOps / Cloud Engineer</div>
+          <div class="job-meta">
+            <span class="job-tag">📍 Remote</span>
+            <span class="job-tag">⏰ Full Time</span>
+            <span class="job-tag">💰 ₹5L–₹10L/year</span>
+            <span class="job-tag">🎓 B.Tech/MCA</span>
+          </div>
+        </div>
+        <a href="#applyForm" class="btn btn-primary">Apply Now</a>
+      </div>
+      <div class="job-card">
+        <div>
+          <div class="job-title">Intern — Software Developer</div>
+          <div class="job-meta">
+            <span class="job-tag">📍 Prayagraj</span>
+            <span class="job-tag">⏰ Internship (6 months)</span>
+            <span class="job-tag">💰 ₹5,000–₹10,000/month</span>
+            <span class="job-tag">🎓 Any CS Student</span>
+          </div>
+        </div>
+        <a href="#applyForm" class="btn btn-primary">Apply Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Application Form -->
+<section class="section" id="applyForm" style="background:var(--dark-2);">
+  <div class="container">
+    <div class="section-header animate">
+      <span class="section-badge">Apply Now</span>
+      <h2 class="section-title">Submit Your Application</h2>
+      <p class="section-subtitle">Fill in your details and upload your CV. We'll get back to you within 3–5 business days.</p>
+    </div>
+
+    <form class="form-container animate" id="candidateForm" onsubmit="submitApplication(event)" novalidate>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fullName">Full Name *</label>
+          <input type="text" id="fullName" name="fullName" placeholder="e.g. Rahul Sharma" required/>
+          <div class="form-error" id="fullNameErr">Full name is required</div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" placeholder="rahul@gmail.com" required/>
+          <div class="form-error" id="emailErr">Valid email address is required</div>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="phone">Phone Number *</label>
+          <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" maxlength="10" required/>
+          <div class="form-error" id="phoneErr">Valid 10-digit phone number required</div>
+        </div>
+        <div class="form-group">
+          <label for="qualification">Highest Qualification *</label>
+          <select id="qualification" name="qualification" required>
+            <option value="">-- Select Qualification --</option>
+            <option value="10th">10th</option>
+            <option value="12th">12th</option>
+            <option value="Diploma">Diploma</option>
+            <option value="B.Tech">B.Tech / B.E.</option>
+            <option value="B.Sc">B.Sc</option>
+            <option value="BCA">BCA</option>
+            <option value="MCA">MCA</option>
+            <option value="M.Tech">M.Tech</option>
+            <option value="MBA">MBA</option>
+            <option value="Other">Other</option>
+          </select>
+          <div class="form-error" id="qualificationErr">Please select your qualification</div>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="experience">Work Experience *</label>
+          <select id="experience" name="experience" required>
+            <option value="">-- Select Experience --</option>
+            <option value="Fresher">Fresher</option>
+            <option value="0-1 Year">0–1 Year</option>
+            <option value="1-2 Years">1–2 Years</option>
+            <option value="2-3 Years">2–3 Years</option>
+            <option value="3-5 Years">3–5 Years</option>
+            <option value="5+ Years">5+ Years</option>
+          </select>
+          <div class="form-error" id="experienceErr">Please select your experience level</div>
+        </div>
+        <div class="form-group">
+          <label for="position">Position Applying For</label>
+          <select id="position" name="position">
+            <option value="">-- Select Position --</option>
+            <option value="Full Stack Developer">Full Stack Developer</option>
+            <option value="AI/ML Engineer">AI/ML Engineer</option>
+            <option value="UI/UX Designer">UI/UX Designer</option>
+            <option value="DevOps Engineer">DevOps / Cloud Engineer</option>
+            <option value="Intern">Software Intern</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="address">Full Address *</label>
+        <textarea id="address" name="address" rows="3" placeholder="House No., Street, City, State, PIN Code" required></textarea>
+        <div class="form-error" id="addressErr">Address is required</div>
+      </div>
+
+      <div class="form-group">
+        <label>Upload CV / Resume * (PDF, DOC, DOCX — Max 10MB)</label>
+        <div class="file-upload" id="fileUploadArea" onclick="document.getElementById('cvFile').click()" ondragover="handleDragOver(event)" ondrop="handleDrop(event)" ondragleave="this.classList.remove('drag-over')">
+          <input type="file" id="cvFile" name="cv" accept=".pdf,.doc,.docx" onchange="handleFileSelect(event)"/>
+          <div class="file-upload-icon">📄</div>
+          <div class="file-upload-text">
+            <p>Drag & drop your CV here or <span>browse files</span></p>
+            <p style="font-size:0.78rem;margin-top:0.3rem;">Supports PDF, DOC, DOCX • Max 10MB</p>
+          </div>
+          <div class="file-name" id="fileName"></div>
+        </div>
+        <div class="form-error" id="cvErr">Please upload your CV</div>
+      </div>
+
+      <div style="background:rgba(0,97,242,0.05);border:1px solid rgba(0,97,242,0.1);border-radius:8px;padding:1rem;margin-bottom:1.5rem;">
+        <label style="display:flex;align-items:flex-start;gap:0.75rem;cursor:pointer;">
+          <input type="checkbox" id="termsCheck" style="margin-top:0.2rem;width:16px;height:16px;accent-color:var(--primary);"/>
+          <span style="font-size:0.85rem;color:var(--text-muted);">I confirm that all information provided is accurate and I agree to the <a href="#" style="color:var(--primary-light);">Terms & Privacy Policy</a> of Varkhad Technologies.</span>
+        </label>
+        <div class="form-error" id="termsErr">You must accept the terms to proceed</div>
+      </div>
+
+      <button type="submit" class="btn btn-primary" id="submitBtn" style="width:100%;justify-content:center;font-size:1rem;padding:1rem;">
+        🚀 Submit Application
+      </button>
+
+      <!-- Success Message -->
+      <div id="successMessage" style="display:none;background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.3);border-radius:12px;padding:1.5rem;text-align:center;margin-top:1.5rem;">
+        <div style="font-size:3rem;margin-bottom:0.75rem;">🎉</div>
+        <h3 style="color:var(--success);margin-bottom:0.5rem;">Application Submitted!</h3>
+        <p style="color:var(--text-muted);font-size:0.9rem;">Thank you for applying! Our HR team will review your application and contact you within 3–5 business days.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><a href="index.html" class="nav-logo" style="margin-bottom:1rem;display:inline-flex;"><div class="logo-icon">VT</div><div class="logo-text">Varkhad Technologies <span>Private Limited</span></div></a><p>Building digital solutions that power businesses forward.</p></div><div><h4 class="footer-heading">Quick Links</h4><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li></ul></div><div><h4 class="footer-heading">Services</h4><ul class="footer-links"><li><a href="services.html">Web Development</a></li><li><a href="services.html">Mobile Apps</a></li><li><a href="services.html">AI & ML</a></li><li><a href="services.html">Cloud Solutions</a></li></ul></div><div><h4 class="footer-heading">Contact</h4><ul class="footer-links"><li><a href="tel:9935600481">📞 +91 9935600481</a></li><li><a href="mailto:mv4708466@gmail.com">✉️ mv4708466@gmail.com</a></li><li><a href="https://wa.me/919935600481">💬 WhatsApp</a></li><li><a href="#">📍 Prayagraj - 212301</a></li></ul></div></div><div class="footer-bottom"><p>© 2024 Varkhad Technologies Private Limited. All rights reserved.</p><p>Made with ❤️ in Prayagraj, India</p></div></div></footer>
+
+<a href="https://wa.me/919935600481" class="whatsapp-btn" target="_blank">💬<span class="whatsapp-tooltip">Chat on WhatsApp</span></a>
+<button class="chatbot-toggle" onclick="toggleChatbot()">🤖</button>
+<div class="chatbot-box" id="chatbotBox"><div class="chatbot-header"><div style="font-size:1.5rem;">🤖</div><div><h4>VarkhAI Assistant</h4><p>🟢 Online</p></div><button onclick="toggleChatbot()" style="margin-left:auto;background:none;border:none;color:white;cursor:pointer;font-size:1.2rem;">✕</button></div><div class="chatbot-messages" id="chatMessages"><div class="chat-msg bot">👋 Hi! Looking to join our team? I can help you with the application process!</div></div><div class="chat-quick-btns" id="quickBtns"><button class="quick-btn" onclick="quickChat('How to apply')">📝 How to apply</button><button class="quick-btn" onclick="quickChat('Salary')">💰 Salary</button><button class="quick-btn" onclick="quickChat('Internship')">🎓 Internship</button></div><div class="chatbot-input"><input type="text" id="chatInput" placeholder="Ask about careers..." onkeypress="if(event.key==='Enter')sendChat()"/><button onclick="sendChat()">➤</button></div></div>
+
+<script src="js/main.js"></script>
+<script src="js/chatbot.js"></script>
+<script src="js/careers.js"></script>
+</body>
+</html>
